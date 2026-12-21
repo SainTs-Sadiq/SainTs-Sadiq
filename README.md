@@ -7,7 +7,7 @@ I graduated in Cybersecurity Science from the Federal University of Technology, 
 ## 🔭 What I'm building
 
 - **Cloud-Guardian** — a multi-user AWS intrusion detection platform. It ingests CloudTrail, GuardDuty and VPC flow data, maps findings to MITRE ATT&CK, scores them with rules plus an anomaly model, and drives risk-tiered remediation. FastAPI, Celery/Redis, PostgreSQL, React/TypeScript. *(private, in development)*
-- **Cloud-ML-IDS** — ML intrusion detection for AWS CloudTrail logs: Isolation Forest + Random Forest, MITRE ATT&CK for Cloud mapping, Wazuh SIEM integration, and a SOC dashboard. *(private, cleanup in progress)*
+- **[cloudtrail-ids](https://github.com/SainTs-Sadiq/cloudtrail-ids)** — ML intrusion detection for AWS CloudTrail logs: Isolation Forest + Random Forest, MITRE ATT&CK for Cloud mapping, Wazuh SIEM integration, and a SOC dashboard. Runs on synthetic data, no AWS account needed. *(public)*
 - **[Solana-Agentic-Wallet](https://github.com/SainTs-Sadiq/Solana-Agentic-Wallet)** — an autonomous wallet that lets AI agents hold SOL/SPL tokens and sign transactions on Solana, with a policy engine enforcing transfer limits and a full audit trail. Built for the Superteam Nigeria DeFi Developer Challenge.
 - **Nexus_0ne** — my personal project: a marketplace backend with merchant KYC onboarding, Paystack payments, a double-entry ledger, referral commissions, payouts, and item-level fulfillment. FastAPI + PostgreSQL. *(private, actively building)*
 
